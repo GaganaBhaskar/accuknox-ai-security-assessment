@@ -16,7 +16,7 @@
 pip install requests matplotlib
 ```
 
-All written answers are in [AccuKnox_Assignment.pdf](AccuKnox_Assignment.pdf).
+All written answers are in Accuknox assessment submission docx.
 
 ## How to run
 
