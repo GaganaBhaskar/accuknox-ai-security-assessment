@@ -8,5 +8,8 @@ names = [s["name"] for s in students]
 scores = [s["score"] for s in students]
 avg = sum(scores)/len(students)
 print("Average Score:",avg)
+plt.title("Score Visualization")
+plt.xlabel("names")
+plt.ylabel("score")
 plt.bar(names, scores)
 plt.show()
