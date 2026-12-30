@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import requests
 
-url = "http://localhost:8000/scores.json"
+url = "http://localhost:8000/scores.json" #uses local host
 response = requests.get(url,timeout=15)
 students = response.json()
 names = [s["name"] for s in students]
